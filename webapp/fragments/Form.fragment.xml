@@ -1,0 +1,24 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+	<Dialog id="helloDialog" afterClose="closeDialog">
+		<content>
+			<f:SimpleForm id="SimpleFormDisplay354" editable="false" layout="ResponsiveGridLayout" title="Airline" singleContainerFullSize="false">
+				<f:content>
+					<Label text="Airline Code"/>
+					<Input id="Carrid" value="{airline>/Carrid}"/>
+					<Label text="Airline Name"/>
+					<Input id="Carrname" value="{airline>/Carrname}"/>
+					<Label text="Currency"/>
+					<Input id="Currcode" value="{airline>/Currcode}"/>
+					<Label text="Url"/>
+					<Input id="Url" value="{airline>/Url}"/>
+				</f:content>
+			</f:SimpleForm>
+		</content>
+		<beginButton>
+			<Button text="OK" press="onOkPress"></Button>
+		</beginButton>
+		<endButton>
+			<Button text="Cancel" press="onCancelPress"></Button>
+		</endButton>
+	</Dialog>
+</core:FragmentDefinition>
